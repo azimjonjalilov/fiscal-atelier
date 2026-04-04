@@ -1,0 +1,11 @@
+.wrapper {
+  width: 100%;
+  min-height: 100dvh;
+  display: grid;
+  grid-template-columns: 256px 1fr;
+  grid-template-rows: auto 1fr;
+}
+
+.sidebar {
+  grid-row: auto / span 2;
+}
