@@ -1,0 +1,70 @@
+.container {
+  margin-top: 40px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.card {
+  width: 100%;
+  padding: 32px;
+  border-radius: 24px;
+  background-color: #fff;
+  transition: all 0.3s ease;
+
+  .icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background-color: #eff4ff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+  }
+
+  h3 {
+    margin-top: 24px;
+    font-size: 18px;
+    line-height: 28px;
+    font-weight: 800;
+    color: #0b1c30;
+    font-family: var(--manrope);
+  }
+
+  .desc {
+    margin-top: 7px;
+    font-size: 16px;
+    line-height: 18px;
+    color: #3d4a3d;
+    font-family: var(--manrope);
+    font-weight: 400;
+  }
+
+  .active {
+    margin-top: 16px;
+    font-size: 10px;
+    line-height: 15px;
+    color: #94a3b8;
+    font-weight: 800;
+    font-family: var(--inter);
+    letter-spacing: 1px;
+  }
+
+  &:hover {
+    background-color: #006e2f05;
+
+    .icon {
+      background-color: #fff;
+    }
+
+    path {
+      fill: #006e2f;
+    }
+
+    .active {
+      color: #006e2f;
+    }
+  }
+}

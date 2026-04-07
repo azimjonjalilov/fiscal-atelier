@@ -1,7 +1,12 @@
-import React from "react";
+import UsersPage from "./pages/users/UsersPage";
+import "./App.css";
 
 const App = () => {
-  return <div>App</div>;
+  return (
+    <div>
+      <UsersPage />
+    </div>
+  );
 };
 
 export default App;
